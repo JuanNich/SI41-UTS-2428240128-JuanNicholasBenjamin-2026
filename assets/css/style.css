@@ -7,7 +7,7 @@
 
 body {
     background-color: #fffaf9;
-    color: #333;
+    color: #272727;
 }
 
 
@@ -21,12 +21,12 @@ body {
 .logo { font-weight: 700; font-size: 1.2rem; }
 
 .nav-links { display: flex; list-style: none; gap: 30px; }
-.nav-links a { text-decoration: none; color: #555; font-weight: 500; }
+.nav-links a { text-decoration: none; color: #3d3d3d; font-weight: 500; }
 
 
 .btn-solid {
-    background-color: #e57373;
-    color: white;
+    background-color: #f59393;
+    color: rgb(175, 126, 126);
     padding: 10px 25px;
     border: none;
     border-radius: 25px;
@@ -35,8 +35,8 @@ body {
 
 .btn-outline {
     background-color: transparent;
-    border: 1px solid #e57373;
-    color: #e57373;
+    border: 1px solid #e48181;
+    color: #d17979;
     padding: 10px 25px;
     border-radius: 25px;
     cursor: pointer;
@@ -51,7 +51,7 @@ body {
 }
 
 .hero-content { flex: 1; }
-.subtitle { color: #e57373; font-weight: 600; margin-bottom: 10px; }
+.subtitle { color: #e9a1a1; font-weight: 600; margin-bottom: 10px; }
 h1 { font-size: 3.5rem; line-height: 1.2; margin-bottom: 20px; }
 .description { color: #666; margin-bottom: 30px; }
 .hero-buttons { display: flex; gap: 15px; }
